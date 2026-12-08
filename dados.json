@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T22:38:05+00:00",
+ "atualizado_em": "2026-12-08T21:15:33+00:00",
  "minimo_semana": 30,
  "teto_video": 0.1,
  "classificacao_pronta": true,
@@ -502,6 +502,11 @@
       "data": "2026-12-07",
       "dolar": 9.48,
       "ibovespa": -8.21
+     },
+     {
+      "data": "2026-12-08",
+      "dolar": 11.45,
+      "ibovespa": -8.76
      }
     ]
    }
@@ -1065,6 +1070,11 @@
       "data": "2026-12-07",
       "dolar": 10.05,
       "ibovespa": -8.99
+     },
+     {
+      "data": "2026-12-08",
+      "dolar": 12.03,
+      "ibovespa": -9.54
      }
     ]
    }
