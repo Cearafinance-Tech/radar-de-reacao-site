@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T19:22:39+00:00",
+ "atualizado_em": "2026-12-17T15:41:49+00:00",
  "minimo_semana": 30,
  "teto_video": 0.1,
  "classificacao_pronta": true,
@@ -536,7 +536,12 @@
      {
       "data": "2026-12-16",
       "dolar": 11.38,
-      "ibovespa": -11.21
+      "ibovespa": -11.07
+     },
+     {
+      "data": "2026-12-17",
+      "dolar": null,
+      "ibovespa": -10.11
      }
     ]
    }
@@ -1134,7 +1139,12 @@
      {
       "data": "2026-12-16",
       "dolar": 11.96,
-      "ibovespa": -11.96
+      "ibovespa": -11.82
+     },
+     {
+      "data": "2026-12-17",
+      "dolar": null,
+      "ibovespa": -10.87
      }
     ]
    }
